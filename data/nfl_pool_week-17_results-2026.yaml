@@ -6,6 +6,30 @@ games:
     away: Ravens
     home: Bengals
     kickoff_time: '2027-01-01T01:15:00Z'
+    status: in_progress
+    away_score: 30
+    home_score: 30
+    winner: null
+  Commanders@Jaguars:
+    away: Commanders
+    home: Jaguars
+    kickoff_time: '2027-01-02T21:30:00Z'
+    status: scheduled
+    away_score: null
+    home_score: null
+    winner: null
+  Chiefs@Chargers:
+    away: Chiefs
+    home: Chargers
+    kickoff_time: '2027-01-03T01:00:00Z'
+    status: scheduled
+    away_score: null
+    home_score: null
+    winner: null
+  Rams@Buccaneers:
+    away: Rams
+    home: Buccaneers
+    kickoff_time: '2027-01-03T18:00:00Z'
     status: scheduled
     away_score: null
     home_score: null
@@ -85,6 +109,14 @@ games:
   Eagles@49ers:
     away: Eagles
     home: 49ers
+    kickoff_time: '2027-01-03T21:25:00Z'
+    status: scheduled
+    away_score: null
+    home_score: null
+    winner: null
+  Broncos@Patriots:
+    away: Broncos
+    home: Patriots
     kickoff_time: '2027-01-04T01:20:00Z'
     status: scheduled
     away_score: null
@@ -94,38 +126,6 @@ games:
     away: Texans
     home: Packers
     kickoff_time: '2027-01-05T01:15:00Z'
-    status: scheduled
-    away_score: null
-    home_score: null
-    winner: null
-  Commanders@Jaguars:
-    away: Commanders
-    home: Jaguars
-    kickoff_time: null
-    status: scheduled
-    away_score: null
-    home_score: null
-    winner: null
-  Chiefs@Chargers:
-    away: Chiefs
-    home: Chargers
-    kickoff_time: null
-    status: scheduled
-    away_score: null
-    home_score: null
-    winner: null
-  Broncos@Patriots:
-    away: Broncos
-    home: Patriots
-    kickoff_time: null
-    status: scheduled
-    away_score: null
-    home_score: null
-    winner: null
-  Rams@Buccaneers:
-    away: Rams
-    home: Buccaneers
-    kickoff_time: null
     status: scheduled
     away_score: null
     home_score: null
