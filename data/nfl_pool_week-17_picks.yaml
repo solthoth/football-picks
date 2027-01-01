@@ -36,9 +36,6 @@ games:
 - id: Eagles@49ers
   away: Eagles
   home: 49ers
-- id: Texans@Packers
-  away: Texans
-  home: Packers
 - id: Commanders@Jaguars
   away: Commanders
   home: Jaguars
@@ -51,6 +48,9 @@ games:
 - id: Rams@Buccaneers
   away: Rams
   home: Buccaneers
+- id: Texans@Packers
+  away: Texans
+  home: Packers
 participants:
 - name: Sumo
   picks:
@@ -65,11 +65,11 @@ participants:
     Raiders@Cardinals: Raiders
     Lions@Bears: Lions
     Eagles@49ers: 49ers
-    Texans@Packers: Packers
     Commanders@Jaguars: Jaguars
     Chiefs@Chargers: Chiefs
     Broncos@Patriots: Broncos
     Rams@Buccaneers: Rams
+    Texans@Packers: Packers
   tie_breaker_total_score: 47
 - name: Rusty
   picks:
@@ -84,11 +84,11 @@ participants:
     Raiders@Cardinals: Raiders
     Lions@Bears: Bears
     Eagles@49ers: 49ers
-    Texans@Packers: Packers
     Commanders@Jaguars: Jaguars
     Chiefs@Chargers: Chiefs
     Broncos@Patriots: Broncos
     Rams@Buccaneers: Buccaneers
+    Texans@Packers: Packers
   tie_breaker_total_score: 44
 - name: Austin
   picks:
@@ -103,11 +103,11 @@ participants:
     Raiders@Cardinals: Raiders
     Lions@Bears: Bears
     Eagles@49ers: 49ers
-    Texans@Packers: Packers
     Commanders@Jaguars: Commanders
     Chiefs@Chargers: Chiefs
     Broncos@Patriots: Broncos
     Rams@Buccaneers: Rams
+    Texans@Packers: Packers
   tie_breaker_total_score: 42
 - name: Tere
   picks:
@@ -122,11 +122,11 @@ participants:
     Raiders@Cardinals: Cardinals
     Lions@Bears: Lions
     Eagles@49ers: 49ers
-    Texans@Packers: Packers
     Commanders@Jaguars: Jaguars
     Chiefs@Chargers: Chiefs
     Broncos@Patriots: Broncos
     Rams@Buccaneers: Rams
+    Texans@Packers: Packers
   tie_breaker_total_score: 52
 - name: Rene
   picks:
@@ -141,11 +141,11 @@ participants:
     Raiders@Cardinals: Raiders
     Lions@Bears: Bears
     Eagles@49ers: 49ers
-    Texans@Packers: Packers
     Commanders@Jaguars: Jaguars
     Chiefs@Chargers: Chiefs
     Broncos@Patriots: Broncos
     Rams@Buccaneers: Rams
+    Texans@Packers: Packers
   tie_breaker_total_score: 42
 - name: Kiko
   picks:
@@ -160,11 +160,11 @@ participants:
     Raiders@Cardinals: Raiders
     Lions@Bears: Lions
     Eagles@49ers: 49ers
-    Texans@Packers: Packers
     Commanders@Jaguars: Jaguars
     Chiefs@Chargers: Chiefs
     Broncos@Patriots: Broncos
     Rams@Buccaneers: Rams
+    Texans@Packers: Packers
   tie_breaker_total_score: 48
 - name: Adrianna
   picks:
@@ -179,11 +179,11 @@ participants:
     Raiders@Cardinals: Cardinals
     Lions@Bears: Bears
     Eagles@49ers: 49ers
-    Texans@Packers: Packers
     Commanders@Jaguars: Jaguars
     Chiefs@Chargers: Chiefs
     Broncos@Patriots: Broncos
     Rams@Buccaneers: Rams
+    Texans@Packers: Packers
   tie_breaker_total_score: 49
 - name: Monica
   picks:
@@ -198,11 +198,11 @@ participants:
     Raiders@Cardinals: Raiders
     Lions@Bears: Bears
     Eagles@49ers: 49ers
-    Texans@Packers: Packers
     Commanders@Jaguars: Jaguars
     Chiefs@Chargers: Chargers
     Broncos@Patriots: Broncos
     Rams@Buccaneers: Rams
+    Texans@Packers: Packers
   tie_breaker_total_score: 52
 - name: Sergio
   picks:
@@ -217,11 +217,11 @@ participants:
     Raiders@Cardinals: Raiders
     Lions@Bears: Lions
     Eagles@49ers: 49ers
-    Texans@Packers: Packers
     Commanders@Jaguars: Jaguars
     Chiefs@Chargers: Chiefs
     Broncos@Patriots: Broncos
     Rams@Buccaneers: Rams
+    Texans@Packers: Packers
   tie_breaker_total_score: 53
 - name: Jose
   picks:
@@ -236,9 +236,9 @@ participants:
     Raiders@Cardinals: Raiders
     Lions@Bears: Bears
     Eagles@49ers: 49ers
-    Texans@Packers: Packers
     Commanders@Jaguars: Jaguars
     Chiefs@Chargers: Chiefs
     Broncos@Patriots: Broncos
     Rams@Buccaneers: Rams
+    Texans@Packers: Packers
   tie_breaker_total_score: 42
